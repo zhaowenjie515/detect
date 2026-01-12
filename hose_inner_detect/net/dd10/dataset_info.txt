@@ -1,0 +1,8 @@
+数据集划分信息
+创建时间: dd10
+总文件数: 1034
+划分比例: 训练集 70.0% | 验证集 20.0% | 测试集 10.0%
+文件数量: 训练集 723 | 验证集 206 | 测试集 105
+原始图像目录: D:\deeplearning\make_dataset\image5_1000
+原始标签目录: D:\deeplearning\make_dataset\labels5
+输出目录: D:\deeplearning\make_dataset\dd10

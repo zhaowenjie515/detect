@@ -1,0 +1,55 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.1.2 Chrome/138.0.7204.243 Electron/37.4.0 Safari/537.36" version="28.1.2">
+  <diagram name="第 1 页" id="-7rQbeVsr8m0xogR2BUK">
+    <mxGraphModel dx="1426" dy="841" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1920" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="b5n4ZJfa0qQig2_bk-WJ-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=1;" parent="1" source="fMxp9Xkm4Ci2E57R2-uj-1" target="b5n4ZJfa0qQig2_bk-WJ-2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fMxp9Xkm4Ci2E57R2-uj-1" value="Disable&lt;br&gt;&lt;div&gt;（默认）&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="340" y="290" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="b5n4ZJfa0qQig2_bk-WJ-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;dashed=1;" parent="1" source="fMxp9Xkm4Ci2E57R2-uj-2" target="b5n4ZJfa0qQig2_bk-WJ-1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fMxp9Xkm4Ci2E57R2-uj-2" value="Enable" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="649" y="290" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="fMxp9Xkm4Ci2E57R2-uj-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" source="fMxp9Xkm4Ci2E57R2-uj-7" target="fMxp9Xkm4Ci2E57R2-uj-2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fMxp9Xkm4Ci2E57R2-uj-8" value="模型加载完成" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="fMxp9Xkm4Ci2E57R2-uj-5" vertex="1" connectable="0">
+          <mxGeometry x="-0.3143" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fMxp9Xkm4Ci2E57R2-uj-7" value="检测服务模块" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="629" y="173" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="b5n4ZJfa0qQig2_bk-WJ-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" source="b5n4ZJfa0qQig2_bk-WJ-1" target="fMxp9Xkm4Ci2E57R2-uj-1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="b5n4ZJfa0qQig2_bk-WJ-7" value="点击开始检测" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="b5n4ZJfa0qQig2_bk-WJ-3" vertex="1" connectable="0">
+          <mxGeometry x="-0.2857" y="2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="b5n4ZJfa0qQig2_bk-WJ-1" value="开始按钮" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="629" y="402" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="b5n4ZJfa0qQig2_bk-WJ-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" source="b5n4ZJfa0qQig2_bk-WJ-2" target="fMxp9Xkm4Ci2E57R2-uj-2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="b5n4ZJfa0qQig2_bk-WJ-6" value="点击停止检测" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="b5n4ZJfa0qQig2_bk-WJ-4" vertex="1" connectable="0">
+          <mxGeometry x="-0.0621" y="3" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="b5n4ZJfa0qQig2_bk-WJ-2" value="停止按钮" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="320" y="173" width="120" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

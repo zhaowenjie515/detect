@@ -1,0 +1,35 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.1.2 Chrome/138.0.7204.243 Electron/37.4.0 Safari/537.36" version="28.1.2">
+  <diagram name="第 1 页" id="luAGkO6JqQVAjD_PQ20y">
+    <mxGraphModel dx="1426" dy="841" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1200" pageHeight="1920" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="jOTjXf2VkqgYPxKLEzlO-3" value="红灯&lt;div&gt;（默认）&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="310" y="280" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="jOTjXf2VkqgYPxKLEzlO-4" value="绿灯" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="650" y="280" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="jOTjXf2VkqgYPxKLEzlO-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" source="jOTjXf2VkqgYPxKLEzlO-5" target="jOTjXf2VkqgYPxKLEzlO-3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jOTjXf2VkqgYPxKLEzlO-7" value="断开连接" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="jOTjXf2VkqgYPxKLEzlO-6" vertex="1" connectable="0">
+          <mxGeometry x="0.2476" y="2" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jOTjXf2VkqgYPxKLEzlO-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" source="jOTjXf2VkqgYPxKLEzlO-5" target="jOTjXf2VkqgYPxKLEzlO-4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jOTjXf2VkqgYPxKLEzlO-9" value="连接成功" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="jOTjXf2VkqgYPxKLEzlO-8" vertex="1" connectable="0">
+          <mxGeometry x="0.2522" relative="1" as="geometry">
+            <mxPoint y="6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="jOTjXf2VkqgYPxKLEzlO-5" value="PLC" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="450" y="140" width="120" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

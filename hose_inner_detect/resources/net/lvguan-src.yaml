@@ -1,0 +1,21 @@
+# YOLOv5 🚀 by Ultralytics, GPL-3.0 license
+# COCO128 datasets https://www.kaggle.com/ultralytics/coco128 (first 128 images from COCO train2017) by Ultralytics
+# Example usage: python train.py --data coco128.yaml
+# parent
+# ├── yolov5
+# └── datasets
+#     └── coco128  ← downloads here (7 MB)
+
+
+# Classes
+nc: 6
+names:
+  0: sb
+  1: sk
+  2: qy
+  3: yy
+  4: hh
+  5: cy
+
+
+# Download script/URL (optional)

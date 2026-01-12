@@ -1,0 +1,36 @@
+<RCC>
+    <qresource prefix="/icons">
+        <file>../resources/pic/warning.png</file>
+        <file>../resources/pic/green_light.png</file>
+        <file>../resources/pic/red_light.png</file>
+        <file>../resources/pic/closewindow.png</file>
+        <file>../resources/pic/sure.png</file>
+        <file>../resources/pic/open.png</file>
+        <file>../resources/pic/close.png</file>
+        <file>../resources/pic/logo.ico</file>
+        <file>../resources/pic/create.svg</file>
+        <file>../resources/pic/top.svg</file>
+        <file>../resources/pic/right.svg</file>
+        <file>../resources/pic/left.svg</file>
+        <file>../resources/pic/bottom.svg</file>
+        <file>../resources/pic/startshow.png</file>
+        <file>../resources/pic/live.svg</file>
+        <file>../resources/pic/pause.svg</file>
+        <file>../resources/pic/add.svg</file>
+        <file>../resources/pic/sub.svg</file>
+        <file>../resources/pic/loading.gif</file>
+        <file>../resources/pic/huakuai.png</file>
+        <file>../resources/pic/plus.svg</file>
+        <file>../resources/pic/reduce.svg</file>
+        <file>../resources/pic/settings.svg</file>
+        <file>../resources/pic/verify.svg</file>
+        <file>../resources/pic/not_detect.svg</file>
+        <file>../resources/pic/cuowei.svg</file>
+        <file>../resources/pic/color.svg</file>
+        <file>../resources/pic/threshold.svg</file>
+        <file>../resources/pic/rank_ai.png</file>
+        <file>../resources/pic/mode.svg</file>
+        <file>../resources/pic/pre.png</file>
+        <file>../resources/pic/next.png</file>
+    </qresource>
+</RCC>

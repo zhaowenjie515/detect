@@ -1,0 +1,11 @@
+.idea/*
+image
+saveImg
+logs
+build
+src/LICENSE/*
+*.pyc
+*.log
+/temp
+/templates
+*/**/*.pt

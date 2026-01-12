@@ -1,0 +1,642 @@
+/* 亮色主题 */
+
+QMainWindow {
+    background-color: #F5F5F5;
+    color: #333333;
+}
+
+QPushButton {
+    background-color: #44cef6; /* 按钮背景色 */
+    color: white; /* 字体颜色 */
+    border: none; /* 边框 */
+    border-radius: 10px; /* 圆角 */
+    outline: none;  /* 移除焦点虚线框 */
+}
+
+QPushButton#btn_search {
+    background-color: #44cef6;  /* 按钮背景色 */
+    color: white;               /* 字体颜色 */
+    border: none;               /* 去掉边框 */
+    border-top-right-radius: 10px;     /* 右上圆角 */
+    border-bottom-right-radius: 10px;  /* 右下圆角 */
+    border-top-left-radius: 0;          /* 左上直角 */
+    border-bottom-left-radius: 0;       /* 左下直角 */
+}
+
+QPushButton#btn_search:hover,
+QPushButton:hover {
+    background-color: #64d4f6; /* 悬停时背景色 */
+}
+
+QPushButton#btn_search:pressed, 
+QPushButton:pressed {
+    background-color: #34bde6; /* 按下时背景色 */
+}
+
+/* 停止、告警按钮样式 */
+QPushButton#bt_warn {
+    border: none; /* 边框 */
+    border-radius: 2px; /* 圆角 */
+}
+
+QPushButton#bt_warn,
+QPushButton#btn_settings,
+QPushButton#bt_stop {
+    background-color: #ff8936; /* 按钮背景色 */
+}
+
+QPushButton#bt_warn:hover,
+QPushButton#btn_settings:hover,
+QPushButton#bt_stop:hover {
+    background-color: #ff9e5a; /* 悬停时背景色 */
+}
+
+QPushButton#bt_stop:disabled,
+QPushButton#btn_settings:disabled,
+QPushButton:disabled {
+    background-color: #cccccc;  /* 灰色背景 */
+    color: #888888;            /* 浅色文字 */
+}
+
+
+QPushButton#bt_warn:pressed,
+QPushButton#btn_settings:pressed,
+QPushButton#bt_stop:pressed {
+    background-color: #cc6e2f; /* 按下时背景色 */
+}
+/* 停止、告警按钮样式 */
+
+/* 新增按钮样式 */
+QPushButton#btn_create {
+    border-radius: 8px; /* 圆角 */
+    padding: 4px; /* 内边距 */
+}
+
+/* 激活按钮样式 */
+QPushButton#btn_active {
+    background-color: none; /* 按钮背景色 */
+    color: black; /* 字体颜色 */
+}
+
+QPushButton#btn_live {
+    border: none; /* 边框 */
+    border-radius: 25px; /* 圆角 */
+}
+
+/* 表格操作栏按钮样式 */
+QPushButton#switch_btn,
+QPushButton#reset_btn,
+QPushButton#update_btn,
+QPushButton#folder_btn,
+QPushButton#delete_btn {
+    color: white;
+    font : 16px;
+    height : 50px;
+    margin:0px 8px;
+    border-radius: 5px;
+}
+
+QPushButton#switch_btn:disabled,
+QPushButton#reset_btn:disabled,
+QPushButton#update_btn:disabled,
+QPushButton#folder_btn:disabled,
+QPushButton#delete_btn:disabled {
+    background-color: #cccccc; 
+    color: #888888;            
+}
+
+QPushButton#reset_btn {
+    background-color: rgb(124, 216, 67);
+}
+
+QPushButton#reset_btn:hover {
+    background-color: rgb(144, 236, 87);
+}
+QPushButton#reset_btn:pressed {
+    background-color: rgb(94, 176, 47);
+}
+
+QPushButton#update_btn,
+QPushButton#btn_update
+ {
+    background-color: #ff8936;
+}
+
+QPushButton#update_btn:hover,
+QPushButton#btn_update:hover
+ {
+    background-color: #ff9e5a; 
+}
+
+QPushButton#update_btn:pressed,
+QPushButton#btn_update:pressed
+ {
+    background-color: #cc6e2f; 
+}
+
+QPushButton#btn_update {
+    border: none; /* 边框 */
+    border-radius: 4px; /* 圆角 */
+}
+
+QPushButton#delete_btn {
+    background-color: #db5a6b;
+}
+
+QPushButton#delete_btn:hover {
+    background-color: #e06273;
+}
+
+QPushButton#delete_btn:pressed {
+    background-color: #c34e5a;
+}
+/* 表格操作栏按钮样式 */
+
+
+QPushButton#btn_max_reduce,
+QPushButton#btn_max_add,
+QPushButton#btn_min_reduce,
+QPushButton#btn_min_add {
+    background-color: #ffffff;
+    border: 1px solid #dcdfe6;
+    padding: 10px;
+    border-radius:25px;
+}
+
+QPushButton#btn_max_reduce:hover,
+QPushButton#btn_max_add:hover,
+QPushButton#btn_min_reduce:hover,
+QPushButton#btn_min_add:hover {
+    background-color: #ecf5ff;
+    color: #409eff;
+}
+
+QPushButton#btn_max_reduce:pressed, QPushButton#btn_max_reduce:checked,
+QPushButton#btn_min_reduce:pressed, QPushButton#btn_min_reduce:checked {
+    border: 1px solid #3a8ee6;
+    color: #409eff;
+}
+
+
+QPushButton#btn_cancel {
+    background-color: #8c8c8c;
+    border: 1px solid #8c8c8c;
+    border-radius: 4px;
+}
+
+QPushButton#btn_cancel:hover {
+    background-color: #a6a6a6;
+}
+
+QPushButton#btn_cancel:pressed {
+    background-color: #666666;
+}
+/* 默认状态 - 浅灰色虚线框 */
+QPushButton#btn_file {
+    border: 2px dashed #bdc3c7;      /* 虚线边框 */
+    border-radius: 5px;              /* 圆角 */
+    padding: 8px 15px;               /* 内边距 */
+    background-color: #f8f9fa;       /* 浅背景 */
+    color: #2c3e50;                 /* 文字颜色 */
+    font-size: 14px;
+}
+
+/* 悬停状态 - 蓝色高亮 */
+QPushButton#btn_file:hover {
+    border-color: #3498db;           /* 蓝色虚线 */
+    background-color: #e8f4fc;       /* 浅蓝背景 */
+}
+
+/* 按下状态 - 深色反馈 */
+QPushButton#btn_file:pressed {
+    background-color: #d6eaf8;       /* 更深的蓝色 */
+    border-color: #2980b9;           /* 深蓝色虚线 */
+}
+
+/* 禁用状态 - 灰色半透明 */
+QPushButton#btn_file:disabled {
+    border: 2px dashed #d5dbdb;
+    color: #95a5a6;
+    background-color: #f0f3f4;
+    opacity: 0.7;
+}
+
+/* 焦点状态 - 橙色虚线（键盘操作时可见） */
+QPushButton#btn_file:focus {
+    border: 2px dashed #e67e22;
+    outline: none;                   /* 移除默认焦点框 */
+}
+
+
+/* QDoubleSpinBox、QSpinBox基础样式 */
+QDoubleSpinBox,
+QSpinBox {
+    border: 1px solid rgb(180, 180, 180);
+    border-radius: 5px;
+    padding: 2px 5px;
+    background: white;
+}
+
+/* 通用控件选中背景 */
+QDoubleSpinBox::selected,
+QSpinBox::selected {
+    background: #3498db;  /* 使用 background 或 background-color */
+}
+
+/* 悬停效果 */
+QDoubleSpinBox:hover,
+QSpinBox:hover {
+    border-color: #3498db;
+    background-color: #f8f9fa;
+}
+
+/* 焦点效果 */
+QDoubleSpinBox:focus,
+QSpinBox:focus {
+    border: 1px solid #2980b9;
+    background-color: white;
+    outline: none;
+}
+
+/* 按钮基础样式 */
+QDoubleSpinBox::up-button,
+QDoubleSpinBox::down-button,
+QSpinBox::up-button,
+QSpinBox::down-button {
+    width: 24px;
+    border-left: 1px solid #bdc3c7;
+    background: #ecf0f1;
+}
+
+/* 上按钮定位 */
+QDoubleSpinBox::up-button,
+QSpinBox::up-button { 
+    subcontrol-position: top right;
+    border-bottom: 1px solid #bdc3c7;
+    border-top-right-radius: 4px; 
+}
+
+/* 下按钮定位 */
+QDoubleSpinBox::down-button,
+QSpinBox::down-button { 
+    subcontrol-position: bottom right;
+    border-bottom-right-radius: 4px;
+}
+
+/* 按钮悬停效果 */
+QDoubleSpinBox::up-button:hover, 
+QDoubleSpinBox::down-button:hover,
+QSpinBox::up-button:hover, 
+QSpinBox::down-button:hover {
+    background: #d6eaf8;
+    border-left-color: #aebfbf;
+}
+
+/* 按钮按下效果 */
+QDoubleSpinBox::up-button:pressed, 
+QDoubleSpinBox::down-button:pressed,
+QSpinBox::up-button:pressed, 
+QSpinBox::down-button:pressed {
+    background: #85c1e9;
+}
+
+/* 上箭头图标 */
+QDoubleSpinBox::up-arrow,
+QSpinBox::up-arrow {
+    width: 12px; 
+    height: 12px;
+    image: url(:/icons/resources/pic/add.svg);
+}
+
+/* 下箭头图标 */
+QDoubleSpinBox::down-arrow,
+QSpinBox::down-arrow {
+    width: 12px; 
+    height: 12px;
+    image: url(:/icons/resources/pic/sub.svg);
+}
+
+/* 按钮禁用状态 */
+QDoubleSpinBox::up-button:disabled,
+QDoubleSpinBox::down-button:disabled,
+QSpinBox::up-button:disabled,
+QSpinBox::down-button:disabled {
+    background: #f5f5f5;
+}
+QDoubleSpinBox::up-arrow:disabled,
+QDoubleSpinBox::down-arrow:disabled,
+QSpinBox::up-arrow:disabled,
+QSpinBox::down-arrow:disabled {
+    opacity: 0.3;
+}
+/* QDoubleSpinBox、QSpinBox基础样式 */
+
+/* 计数器样式 */
+QWidget#gridWidget{
+    border-radius: 5px;
+	background-color: #e5e5e5;
+    border: 1px solid rgb(180, 180, 180);
+}
+
+QFrame#line {
+    background-color: rgb(255, 255, 255);
+}
+
+
+/* 定位图片样式 */
+QWidget#position_img{
+    border-radius: 5px;
+	background-color: #e5e5e5;
+    border: 1px solid rgb(180, 180, 180);
+}
+
+/** QTableWidget样式 */
+/* Material Design 风格表格 */
+QTableWidget#tab_products {
+    background-color: white;
+    alternate-background-color: #f5f5f5;  /* 交替行颜色 */
+    gridline-color: #e0e0e0;
+    border: 2px solid #d6e4ff;
+    font: 16px "Roboto", "宋体";
+}
+
+QTableWidget::item {
+    border-right: 1px solid #d6e4ff;
+    border-bottom: 1px solid #d6e4ff;
+}
+
+QTableWidget::item:selected {
+    background-color: #E3F2FD;
+    color: #1976D2;
+}
+
+QTableWidget#tab_products QHeaderView::section {
+    background-color: #3498db;
+    color: white;
+    padding: 14px 16px;
+    border: none;
+    border-right: 1px solid #d6e4ff;
+    border-bottom: 1px solid #d6e4ff;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+QTableWidget#tab_history {
+    background-color: white;
+    alternate-background-color: #f5f5f5;  /* 交替行颜色 */
+    gridline-color: #e0e0e0;
+    border: 1px solid #5e5e5e;
+    border-radius: 5px;
+    padding: 1px;
+}
+
+QTableWidget#tab_history > QHeaderView::section:horizontal {
+    border: none;
+    border-right: 1px solid #d6e4ff;
+    border-bottom: 1px solid #d6e4ff;
+    font-weight: 600;
+}
+
+
+/* QHeaderView::section:hover {
+    background-color: #d6eaf8;
+} */
+
+QTableCornerButton::section {
+    background-color: white;
+    border: none;
+    border-bottom: 1px solid #e0e0e0;
+}
+/** QTableWidget样式 */
+
+/** QLineEdit样式 */
+/* 基础样式 */
+QLineEdit {
+    border: 1px solid #b4b4b4;
+    border-radius: 4px;
+    padding: 5px 8px;
+    background: white;
+    selection-background-color: #3498db; /* 选中文本背景色 */
+}
+
+QLineEdit#edt_search {
+    border-top: 1px solid #b4b4b4;      /* 上边框 */
+    border-bottom: 1px solid #b4b4b4;   /* 下边框 */
+    border-left: 1px solid #b4b4b4;     /* 左边框 */
+    border-right: none;                 /* 去掉右边框 */
+    border-radius: 4px;
+    padding: 5px 8px;
+    background: white;
+    selection-background-color: #3498db;
+}
+
+/* 悬停效果 */
+QLineEdit#edt_search:hover,
+QLineEdit:hover {
+    border-color: #3498db;
+    background-color: #f8f9fa;
+}
+
+/* 获得焦点效果 */
+QLineEdit#edt_search:focus,
+QLineEdit:focus {
+    border: 1px solid #2980b9;
+    background-color: white;
+    outline: none; /* 移除系统默认焦点框 */
+}
+
+/* 禁用状态 */
+QLineEdit#edt_search:disabled,
+QLineEdit:disabled {
+    background-color: #f5f5f5;
+    color: #b0b0b0;
+}
+
+/* 只读状态 */
+QLineEdit#edt_search:read-only,
+QLineEdit:read-only {
+    background-color: #f9f9f9;
+    color: #555;
+}
+/** QLineEdit样式 */
+
+QLCDNumber#lcd_ng {
+    color: #ff062b;
+}
+
+/** QSlider样式 */
+QSlider::groove:horizontal{ 
+		height: 12px; 
+		left: 0px; 
+		right: 0px; 
+		border:0px;
+	    border-radius:6px;
+		background:rgba(0,0,0,50);
+ } 
+
+QSlider::handle:horizontal{ 
+		width:  40px; 
+		height: 40px; 
+		margin-top: -20px; 
+		margin-left: 0px; 
+		margin-bottom: -20px; 
+		margin-right: 0px; 
+ 		border-image:url(:/icons/resources/pic/huakuai.png);
+} 
+QSlider::sub-page:horizontal{
+	   background:rgba(80,166,234,1);
+}
+/** QSlider样式 */
+
+/** QMessageBox样式 */
+QMessageBox {
+    background-color: #f8f9fa;
+    border: none; 
+    border-radius: 12px;
+    padding: 15px;
+}
+
+/* 内容文本样式 */
+QMessageBox QLabel {
+    color: #495057;
+    font-size: 14px;
+    font-weight: normal;
+    padding: 10px;
+}
+
+/* 标题文本样式 */
+QMessageBox QLabel#qt_msgbox_label {
+    color: #212529;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* 按钮基础样式 */
+QMessageBox QPushButton {
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 6px;
+    min-width: 60px;
+    font-size: 13px;
+    margin: 0 5px;
+}
+
+/* 确认类按钮样式 */
+QMessageBox QPushButton[text="OK"],
+QMessageBox QPushButton[text="确定"],
+QMessageBox QPushButton[text="Yes"],
+QMessageBox QPushButton[text="是"] {
+    background-color: #44cef6;  
+}
+
+QMessageBox QPushButton[text="OK"]:hover,
+QMessageBox QPushButton[text="确定"]:hover,
+QMessageBox QPushButton[text="Yes"]:hover,
+QMessageBox QPushButton[text="是"]:hover{
+    background-color: #64d4f6;  
+}
+
+QMessageBox QPushButton[text="OK"]:pressed,
+QMessageBox QPushButton[text="确定"]:pressed,
+QMessageBox QPushButton[text="Yes"]:pressed,
+QMessageBox QPushButton[text="是"]:pressed{
+    background-color: #34bde6; 
+}
+
+QMessageBox QPushButton[text="Cancel"],
+QMessageBox QPushButton[text="取消"],
+QMessageBox QPushButton[text="No"], /* No样式不生效 */
+QMessageBox QPushButton[text="否"] {
+    background-color: #dc3545; 
+}
+
+QMessageBox QPushButton[text="Cancel"]:hover,
+QMessageBox QPushButton[text="取消"]:hover,
+QMessageBox QPushButton[text="No"]:hover,
+QMessageBox QPushButton[text="否"]:hover {
+    background-color: #c82333;  
+}
+
+QMessageBox QPushButton[text="Cancel"]:pressed,
+QMessageBox QPushButton[text="取消"]:pressed,
+QMessageBox QPushButton[text="No"]:pressed,
+QMessageBox QPushButton[text="否"]:pressed {
+    background-color: #bd2130;  
+}
+
+
+/* 中立按钮样式 */
+QMessageBox QPushButton[text="Ignore"],
+QMessageBox QPushButton[text="忽略"],
+QMessageBox QPushButton[text="Save"],
+QMessageBox QPushButton[text="保存"] {
+    background-color: #6c757d;  /* 灰色 */
+}
+
+QMessageBox QPushButton[text="Ignore"]:hover,
+QMessageBox QPushButton[text="忽略"]:hover,
+QMessageBox QPushButton[text="Save"]:hover,
+QMessageBox QPushButton[text="保存"]:hover {
+    background-color: #5a6268;  /* 灰色 */
+}
+
+QMessageBox QPushButton[text="Ignore"]:pressed,
+QMessageBox QPushButton[text="忽略"]:pressed,
+QMessageBox QPushButton[text="Save"]:pressed,
+QMessageBox QPushButton[text="保存"]:pressed {
+    background-color: #495057;  /* 灰色 */
+}
+
+/* 图标区域样式 */
+QMessageBox QLabel#qt_msgboxex_icon_label {
+    padding: 10px;
+}
+/** QMessageBox样式 */
+
+QWidget#wdt_line {
+    background: qlineargradient(
+        x1:0, y1:0, x2:1, y2:0,  /* 从左到右渐变 */
+        stop:0 #ff8936,          /* 起始颜色 */
+        stop:1 #44cef6          /* 结束颜色 */
+    );
+    color: white;
+    border: none;               /* 移除默认边框 */
+    padding: 5px;               /* 添加内边距 */
+}
+
+QWidget#wdt_num {
+    background: #e5e5e5;
+    border: 1px solid #dcdfe6;
+    border-radius: 5px;
+}
+
+/* QGroupBox {
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+QGroupBox::title {
+    top: -0.3em;
+} */
+
+QWidget#pie_chart1, #pie_chart2 {
+    border: 1px solid gray;
+    border-radius: 5px;
+    padding: 1px;
+}
+
+/* #groupBox QLabel {
+    color: gainsboro;
+} */
+
+QProgressBar {
+    border-radius: 5px;
+    background: #F0F0F0;
+    text-align: center;
+    color: #333333;
+}
+    
+QProgressBar::chunk {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #4744CEF6, stop:1 #44cef6);
+    border-radius: 5px;
+}

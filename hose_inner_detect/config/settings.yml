@@ -1,0 +1,28 @@
+ori_enable: true # 是否启用原图检测
+diff_enable: true # 是否启用差分检测
+filter_big: true # 是否过滤大缺陷检测
+ori_threshold: [0.3, 0.3, 0.3, 0.3, 0.3, 0.3] # sb、sk、qy、yy、hh、cy
+diff_threshold: [0.3, 0.3, 0.3, 0.3, 0.3] # sb、sk、qy、yy、hh
+sim_threshold: 0.7 # 相似度阈值
+empty_threshold: 0.7 # 空管相似度阈值
+min_count: 5 # 色斑最小聚集数
+hh_contrast: 10 # 划痕对比度阈值
+hh_mean_val: 160 # 划痕背景对比度阈值
+sb_contrast: 25 # 色斑对比度阈值
+zy_sb_contrast: 40 # 扎眼色斑对比度阈值
+sb_mean_val: 160 # 色斑背景对比度阈值
+sk_contrast: 20 # 色块对比度阈值
+sk_mean_val: 160 # 色块背景对比度阈值
+focal_length: 20 # 焦距
+pixels: 0.007 # 像元大小
+offset_match: 0.45 # 偏移匹配阈值
+a_threshold: 0.37 # A锚框阈值
+min_sample_size: 300
+check_interval_secs: 10
+normal_sample_size: 200
+abnormal_sample_size: 20
+es: 20 
+bs: 4
+valid_threshold: 30
+check_big_interval_secs: 30 # 时间间隔
+max_big_size: 15 # 时间间隔内检测出的大缺陷阈值

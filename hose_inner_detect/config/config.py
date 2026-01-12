@@ -1,0 +1,16 @@
+SYS_COMPANY = "兰科智能"
+SYS_PRODUCT = "软管内壁缺陷检测系统"
+SYS_VERSION = "V1.0.0"
+SYS_ICON = ":/icons/resources/pic/logo.ico"
+SYS_AUTHOR = "RankTek AI Technology Co., Ltd."
+SYS_WEBSITE = "https://ranktek.cn"
+SYS_COPYRIGHT = "Copyright © 2023-2024 RankTek AI Technology Co., Ltd. All rights reserved."
+SYS_AUTH_KEY = "ice_ice_ice_ice_"
+SYS_AUTH_FOLDER = "LICENSE"
+SYS_AUTH_PERMANENT_FILE = "license.lic"
+SYS_SAVE_TEMPLATE_FOLDER = "templates"
+SYS_SAVE_FOLDER = r"D:\rank\saveImg"
+SYS_THRESHOLD_GB = 500  # 剩余空间阈值（GB）
+SYS_DAYS_OLD = 90  # 删除创建时间超过多少天的文件夹
+SYS_DRIVE = "D:\\"  # 要检查的磁盘
+SYS_ANOMALIB_MODEL_FOLDER = r"resources/net"
